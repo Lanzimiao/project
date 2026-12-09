@@ -69,3 +69,21 @@ Output:
 Display the sorted bus stop list.
 Display the final ranking chart.
 Allow the user to inspect sorting steps using an interactive slider.
+
+## Flowchart
+
+![Algorithm Flowchart](flowchart.JPG)
+
+## Demo
+
+### Normal Sorting
+
+![Normal Sorting](screenshots/normal_sort.png)
+
+### Zero Passengers
+
+![Zero Passengers](screenshots/zero_passengers.png)
+
+### Invalid Input
+
+![Invalid Input](screenshots/invalid_input.png)
