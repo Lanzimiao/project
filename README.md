@@ -72,18 +72,18 @@ Allow the user to inspect sorting steps using an interactive slider.
 
 ## Flowchart
 
-![Algorithm Flowchart](flowchart.JPG)
+![Algorithm Flowchart](./flowchart.jpg)
 
 ## Demo
 
 ### Normal Sorting
 
-![Normal Sorting](screenshots/normal_sort.png)
+![Normal Sorting](./normal_sort.png)
 
 ### Zero Passengers
 
-![Zero Passengers](screenshots/zero_passengers.png)
+![Zero Passengers](./zero_passengers.png)
 
 ### Invalid Input
 
-![Invalid Input](screenshots/invalid_input.png)
+![Invalid Input](./invalid_input.png)
