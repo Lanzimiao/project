@@ -87,3 +87,26 @@ Allow the user to inspect sorting steps using an interactive slider.
 ### Invalid Input
 
 ![Invalid Input](./invalid_input.png)
+
+## Testing & Verification
+
+The application was tested with normal inputs, edge cases, and invalid inputs to verify algorithm correctness, input validation, and interactive visualization.
+
+| Test Case | Expected Result | Actual Result | Status |
+|---|---|---|---|
+| Already sorted data | Maintain the original order | Original order maintained | Pass |
+| Reverse sorted data | Rearrange stops in descending order | Stops correctly rearranged | Pass |
+| Equal passenger counts | Preserve the original relative order | Stable ordering maintained | Pass |
+| Single bus stop | Return the original stop | Single stop correctly returned | Pass |
+| All zero counts | No additional bus is needed | Correct recommendation displayed | Pass |
+| Partial zero counts | Place zero-count stops at the end | Stops correctly ranked | Pass |
+| Empty input | Display an error message | Error message displayed | Pass |
+| Missing comma | Reject invalid input format | Format error displayed | Pass |
+| Negative passenger count | Reject negative values | Error message displayed | Pass |
+| Non-numeric passenger count | Reject non-numeric values | Error message displayed | Pass |
+| Empty stop name | Reject empty stop names | Error message displayed | Pass |
+
+### AI Acknowledgment
+
+ChatGPT was used to assist with understanding Merge Sort, code development, debugging, Gradio integration, test case design, and project documentation
+
